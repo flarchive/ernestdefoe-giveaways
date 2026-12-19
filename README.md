@@ -2,24 +2,13 @@
 
 > **Read-only archive of released versions of ernestdefoe/giveaways.** Not for installation: use [Packagist](https://packagist.org/packages/ernestdefoe/giveaways) or the [upstream repository](https://github.com/ernestdefoe/giveaways).
 
-**28** versions archived · Latest: [`v0.10.3`](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.10.3) · License: `MIT` · Flarum: `^2.0`
+**0** versions archived · Latest: [`v0.10.4`](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.10.4) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `v0.1.0` | 2026-06-06 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.1.0) |
-| `v0.1.1` | 2026-06-06 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.1.1) |
-| `v0.1.2` | 2026-06-06 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.1.2) |
-| `v0.10.0` | 2026-11-28 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.10.0) |
-| `v0.10.1` | 2026-12-01 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.10.1) |
-| `v0.10.2` | 2026-12-18 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.10.2) |
-| `v0.2.0` | 2026-06-06 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.2.0) |
-| `v0.2.1` | 2026-06-08 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.2.1) |
-| `v0.2.2` | 2026-08-15 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.2.2) |
-| `v0.2.3` | 2026-09-13 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-giveaways/tree/archive/v0.2.3) |
-
-[View all 28 versions](https://github.com/flarchive/ernestdefoe-giveaways/tags)
+| — | — | — | — |
 
 Catalog entry: [packages/ernestdefoe-giveaways.json](https://github.com/flarchive/archive-index/blob/main/packages/ernestdefoe-giveaways.json)
 
